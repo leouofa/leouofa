@@ -241,6 +241,13 @@
   ![MCP](https://img.shields.io/badge/-Model%20Context%20Protocol-000000?style=flat-square)  
   *MCP Server for Gridbeat, empowering AI assistants to map instrument chord fingerings and generate publication-ready vector PDF chord sheets across hardware controllers and acoustic instruments.*
 
+**[Pento-Beat](https://github.com/leouofa/pento-beat)**  
+  ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+  ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+  ![Tone.js](https://img.shields.io/badge/-Tone.js%20%2F%20Web%20Audio-orange?style=flat-square)
+  ![MediaPipe](https://img.shields.io/badge/-MediaPipe%20Vision-f59e0b?style=flat-square&logo=google&logoColor=white)  
+  *A multimodal rhythm trainer, ear training flow state, and computer vision music instrument conducting quantized piano riffs and diatonic scale degrees via real-time hand gesture tracking.*
+
 **[Time Circle](https://github.com/delta-orchid/time-circle)**  
   ![Rust](https://img.shields.io/badge/-Rust-000000?style=flat-square&logo=rust&logoColor=white)
   ![WebAssembly](https://img.shields.io/badge/-WebAssembly-654FF0?style=flat-square&logo=webassembly&logoColor=white)
