@@ -60,6 +60,30 @@
 
 ---
 
+### ⚡️AI & ML
+**[Llama 3.2 3B Ninjutsu](https://github.com/project-kingmaker/llama3.2-3b-ninjutsu)**  
+  ![Llama 3.2](https://img.shields.io/badge/-Llama%203.2-0467DF?style=flat-square)
+  ![MLX](https://img.shields.io/badge/-MLX-9900EF?style=flat-square)
+  ![PyTorch](https://img.shields.io/badge/-PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+  ![Hugging Face](https://img.shields.io/badge/-Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)  
+  *Defensively fine-tuned, edge-optimized 3B parameter coaching model series engineered for direct, pedagogical skill acquisition and biomechanical diagnostics.*
+
+**[LLM Goalie](https://github.com/project-kingmaker/llm-goalie)**  
+  ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
+  ![Apple Silicon](https://img.shields.io/badge/-Apple%20Silicon-000000?style=flat-square&logo=apple&logoColor=white)
+  ![MLX](https://img.shields.io/badge/-MLX-9900EF?style=flat-square)
+  ![Hugging Face](https://img.shields.io/badge/-Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)  
+  *Production-grade, local-first LLM fine-tuning and evaluation engine for Apple Silicon with automated hyperparameter tournaments, active early stopping, and catastrophic forgetting defense.*
+
+**[Imaginator](https://github.com/project-kingmaker/imaginator)**  
+  ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
+  ![Apple Silicon](https://img.shields.io/badge/-Apple%20Silicon-000000?style=flat-square&logo=apple&logoColor=white)
+  ![FLUX.2](https://img.shields.io/badge/-FLUX.2-FF6B6B?style=flat-square)
+  ![MLX](https://img.shields.io/badge/-MLX-9900EF?style=flat-square)  
+  *End-to-end FLUX.2 LoRA training and data engineering framework for Apple Silicon, featuring token-optimized VLM auto-captioning and QLoRA on consumer unified memory.*
+
+---
+
 ### 🔍 OSINT & Knowledge Systems
 **[MacronX](https://github.com/macron1-automations/macronx)**  
   ![Ruby](https://img.shields.io/badge/-Ruby-CC342D?style=flat-square&logo=ruby&logoColor=white)
