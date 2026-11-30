@@ -84,6 +84,14 @@
   ![MLX](https://img.shields.io/badge/-MLX-9900EF?style=flat-square)  
   *End-to-end FLUX.2 LoRA training and data engineering framework for Apple Silicon, featuring token-optimized VLM auto-captioning and QLoRA on consumer unified memory.*
 
+**[FLUX.2 Klein 4B Comic](https://github.com/project-kingmaker/flux2-klein-4b-comic)**  
+  ![FLUX.2](https://img.shields.io/badge/-FLUX.2-FF6B6B?style=flat-square)
+  ![Apple Silicon](https://img.shields.io/badge/-Apple%20Silicon-000000?style=flat-square&logo=apple&logoColor=white)
+  ![MLX](https://img.shields.io/badge/-MLX-9900EF?style=flat-square)
+  ![PyTorch](https://img.shields.io/badge/-PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+  ![Hugging Face](https://img.shields.io/badge/-Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)  
+  *Hardware-conscious, production-grade diffusion adaptation series engineered for high-contrast pen-and-ink comic illustration, dense crosshatching, and technical schematics.*
+
 ---
 
 ### 🔍 OSINT & Knowledge Systems
