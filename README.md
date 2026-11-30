@@ -256,6 +256,13 @@
   ![FFmpeg](https://img.shields.io/badge/-FFmpeg-007808?style=flat-square&logo=ffmpeg&logoColor=white)  
   *A deterministic, audio-reactive procedural flight simulator and generative music video synthesizer built with Python and headless Blender, driven by offline multi-band FFT spectral analysis and Geometry Nodes.*
 
+**[Liquid-Book](https://github.com/loud-thunder/liquid-book)**  
+  ![Rust](https://img.shields.io/badge/-Rust-000000?style=flat-square&logo=rust&logoColor=white)
+  ![egui](https://img.shields.io/badge/-egui-8A2BE2?style=flat-square)
+  ![Rayon](https://img.shields.io/badge/-Rayon-blue?style=flat-square)
+  ![FFmpeg](https://img.shields.io/badge/-FFmpeg-007808?style=flat-square&logo=ffmpeg&logoColor=white)  
+  *A high-performance desktop creative studio in Rust that breathes cinematic motion into static comics, manga, and storyboards using optimal transport ink dynamics and procedural drawing wavefronts.*
+
 **[Gridbeat](https://github.com/leouofa/gridbeat)**  
   ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
   ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
