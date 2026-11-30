@@ -12,13 +12,13 @@
 ### Organizations
 - **[Ninja in Brazil](https://github.com/ninja-in-brazil)** — Productivity, habits, and developer environment tooling.
 - **[Macron1 Automations](https://github.com/macron1-automations)** — OSINT pipelines, knowledge grounding, and Rails CMS tooling.
+- **[Project Kingmaker](https://github.com/project-kingmaker)** — Making local AI practical for everyone through agent-driven workflows.
 - **[Octopus Harness](https://github.com/octopus-harness)** — AI agent workspace harnesses and Rust TUI runbook engines.
 - **[Project Cinderblock](https://github.com/project-cinderblock)** — Locally hosted Ruby on Rails computational laboratories paired with MCP servers.
 - **[Loud Thunder](https://github.com/loud-thunder)** — Programmable, LLM-driven generative art built on real-time GPU code.
 - **[Project Tidalwave](https://github.com/project-tidalwave)** — Independent video games, arcade fighters, and interactive media engineered in Godot 4.
 - **[Delta Orchid](https://github.com/delta-orchid)** — Open-source music creation, theory engines, hardware integrations, and LLM tooling.
 - **[Project Loudhorn](https://github.com/project-loudhorn)** — Open-source publishing tools that make physical, printed books and songbooks accessible through code.
-- **[Project Kingmaker](https://github.com/project-kingmaker)** — Making local AI practical for everyone through agent-driven workflows.
 
 ---
 
@@ -44,7 +44,9 @@
 ![Vercel AI SDK](https://img.shields.io/badge/-Vercel%20AI%20SDK-000000?style=flat-square&logo=vercel&logoColor=white)
 ![pgvector](https://img.shields.io/badge/-pgvector-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/-Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
 ![Jupyter](https://img.shields.io/badge/-Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
+![PyTorch](https://img.shields.io/badge/-PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
 ![SymPy](https://img.shields.io/badge/-SymPy-3B5526?style=flat-square&logo=sympy&logoColor=white)
 ![D3.js](https://img.shields.io/badge/-D3.js-F9A03C?style=flat-square&logo=d3.js&logoColor=white)
