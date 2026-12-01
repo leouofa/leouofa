@@ -99,6 +99,12 @@
   ![MLX](https://img.shields.io/badge/-MLX-9900EF?style=flat-square)  
   *Vision and hierarchical semantic datasets for LoRA training and local LLM fine-tuning.*
 
+**[Synthetic Conductor](https://github.com/project-kingmaker/synthetic-conductor)**  
+  ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
+  ![MCP](https://img.shields.io/badge/-Model%20Context%20Protocol-000000?style=flat-square)
+  ![Audio LLM](https://img.shields.io/badge/-Audio%20LLM%20Training%20Data-8A2BE2?style=flat-square)  
+  *Agent-first multi-MCP orchestration for deterministic harmony, procedural MIDI arrangement, and automated Ableton Live 12 production—built for generating training data for audio LLMs.*
+
 ---
 
 ### 🔍 OSINT & Knowledge Systems
