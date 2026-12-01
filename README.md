@@ -97,7 +97,7 @@
   ![Apache Parquet](https://img.shields.io/badge/-Apache%20Parquet-50ABF1?style=flat-square)
   ![Apple Silicon](https://img.shields.io/badge/-Apple%20Silicon-000000?style=flat-square&logo=apple&logoColor=white)
   ![MLX](https://img.shields.io/badge/-MLX-9900EF?style=flat-square)  
-  *Curated vision and hierarchical semantic datasets combining local Apple Silicon VLM auto-captioning and multi-agent computational synthesis for LoRA training, vector retrieval, RAG, and local LLM fine-tuning.*
+  *Vision and hierarchical semantic datasets for LoRA training and local LLM fine-tuning.*
 
 ---
 
