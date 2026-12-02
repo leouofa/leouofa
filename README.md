@@ -111,6 +111,13 @@
   ![Hugging Face](https://img.shields.io/badge/-Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)  
   *End-to-end local audio dataset curation, multimodal captioning, and DoRA fine-tuning pipeline for Stable Audio 3 on Apple Silicon.*
 
+**[Stable Audio 3 Small Music — Lo-Fi Jazz](https://github.com/project-kingmaker/stable-audio-3-small-music-lowfi-jazz)**  
+  ![Stable Audio 3](https://img.shields.io/badge/-Stable%20Audio%203-FF5500?style=flat-square)
+  ![Apple Silicon](https://img.shields.io/badge/-Apple%20Silicon-000000?style=flat-square&logo=apple&logoColor=white)
+  ![MLX](https://img.shields.io/badge/-MLX-9900EF?style=flat-square)
+  ![Hugging Face](https://img.shields.io/badge/-Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)  
+  *Locally fine-tuned, Apple Silicon–optimized Stable Audio 3.0 Small (`sm-music`) DoRA adapter and fused checkpoint engineered for warm, vinyl-textured lo-fi jazz generation.*
+
 ---
 
 ### 🔍 OSINT & Knowledge Systems
