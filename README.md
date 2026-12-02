@@ -1,7 +1,7 @@
 ## Leonid Medovyy
 
 - 🧑‍🚀 I am Principle Full-Stack Software Engineer (with 20+ years of experience). 
-- 🔟 I started programming calculators at age 6.
+- 🔟 I started programming calculators at age 5.
 - 💾 My web dev journey began in 1996 (with HTML and Notepad).
 - 🖥️ My first desktop programming language was Visual Basic (1997).
 - 🎓 I graduated from College (UofA) in 2007 with degrees in MIS and OM.
