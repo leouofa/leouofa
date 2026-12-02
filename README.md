@@ -104,6 +104,13 @@
   ![Audio LLM](https://img.shields.io/badge/-Audio%20LLM%20Training%20Data-8A2BE2?style=flat-square)  
   *Agent-first multi-MCP orchestration for deterministic harmony, procedural MIDI arrangement, and automated Ableton Live 12 production—built for generating training data for audio LLMs.*
 
+**[Bard](https://github.com/project-kingmaker/bard)**  
+  ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
+  ![Apple Silicon](https://img.shields.io/badge/-Apple%20Silicon-000000?style=flat-square&logo=apple&logoColor=white)
+  ![MLX](https://img.shields.io/badge/-MLX-9900EF?style=flat-square)
+  ![Hugging Face](https://img.shields.io/badge/-Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)  
+  *End-to-end local audio dataset curation, multimodal captioning, and DoRA fine-tuning pipeline for Stable Audio 3 on Apple Silicon.*
+
 ---
 
 ### 🔍 OSINT & Knowledge Systems
