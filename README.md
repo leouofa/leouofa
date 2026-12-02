@@ -53,8 +53,7 @@
 ![Godot Engine](https://img.shields.io/badge/Godot_4-478CBF?style=flat-square&logo=godotengine&logoColor=white)
 ![Blender](https://img.shields.io/badge/Blender-EA7600?style=flat-square&logo=blender&logoColor=white)
 ![C](https://img.shields.io/badge/-C-00599C?style=flat-square&logo=c&logoColor=white)
-![Bash / Zsh](https://img.shields.io/badge/Shell-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
-![Lua](https://img.shields.io/badge/Lua-2C2D72?style=flat-square&logo=lua&logoColor=white)
+![Shell](https://img.shields.io/badge/Shell-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
 
 ---
 
@@ -541,7 +540,6 @@
   *A reliable, lightweight backup automation utility built to keep critical personal data safe and effortlessly archived.*
 
 **[Super Dotfiles](https://github.com/ninja-in-brazil/super-dotfiles)**  
-  ![Shell](https://img.shields.io/badge/-Zsh%20%2F%20Shell-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
-  ![Lua](https://img.shields.io/badge/-Lua%20(Neovim)-2C2D72?style=flat-square&logo=lua&logoColor=white)  
+  ![Shell](https://img.shields.io/badge/-Shell-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
   *An ergonomic macOS terminal and development environment that treats the CLI as an instrument, tuned for maximum efficiency and flow.*
 
