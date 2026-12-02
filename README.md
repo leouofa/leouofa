@@ -69,6 +69,21 @@
   ![Hugging Face](https://img.shields.io/badge/-Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)  
   *Defensively fine-tuned, edge-optimized 3B parameter coaching model series engineered for direct, pedagogical skill acquisition and biomechanical diagnostics.*
 
+**[FLUX.2 Klein 4B Comic](https://github.com/project-kingmaker/flux2-klein-4b-comic)**  
+  ![FLUX.2](https://img.shields.io/badge/-FLUX.2-FF6B6B?style=flat-square)
+  ![Apple Silicon](https://img.shields.io/badge/-Apple%20Silicon-000000?style=flat-square&logo=apple&logoColor=white)
+  ![MLX](https://img.shields.io/badge/-MLX-9900EF?style=flat-square)
+  ![PyTorch](https://img.shields.io/badge/-PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+  ![Hugging Face](https://img.shields.io/badge/-Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)  
+  *Hardware-conscious, production-grade diffusion adaptation series engineered for high-contrast pen-and-ink comic illustration, dense crosshatching, and technical schematics.*
+
+**[Stable Audio 3 Small Music Lo-Fi Jazz](https://github.com/project-kingmaker/stable-audio-3-small-music-lowfi-jazz)**  
+  ![Stable Audio 3](https://img.shields.io/badge/-Stable%20Audio%203-FF5500?style=flat-square)
+  ![Apple Silicon](https://img.shields.io/badge/-Apple%20Silicon-000000?style=flat-square&logo=apple&logoColor=white)
+  ![MLX](https://img.shields.io/badge/-MLX-9900EF?style=flat-square)
+  ![Hugging Face](https://img.shields.io/badge/-Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)  
+  *Locally fine-tuned, Apple Silicon–optimized Stable Audio 3.0 Small DoRA adapter and fused checkpoint engineered for warm, vinyl-textured lo-fi jazz generation.*
+
 **[LLM Goalie](https://github.com/project-kingmaker/llm-goalie)**  
   ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
   ![Apple Silicon](https://img.shields.io/badge/-Apple%20Silicon-000000?style=flat-square&logo=apple&logoColor=white)
@@ -83,27 +98,6 @@
   ![MLX](https://img.shields.io/badge/-MLX-9900EF?style=flat-square)  
   *End-to-end FLUX.2 LoRA training and data engineering framework for Apple Silicon, featuring token-optimized VLM auto-captioning and QLoRA on consumer unified memory.*
 
-**[FLUX.2 Klein 4B Comic](https://github.com/project-kingmaker/flux2-klein-4b-comic)**  
-  ![FLUX.2](https://img.shields.io/badge/-FLUX.2-FF6B6B?style=flat-square)
-  ![Apple Silicon](https://img.shields.io/badge/-Apple%20Silicon-000000?style=flat-square&logo=apple&logoColor=white)
-  ![MLX](https://img.shields.io/badge/-MLX-9900EF?style=flat-square)
-  ![PyTorch](https://img.shields.io/badge/-PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-  ![Hugging Face](https://img.shields.io/badge/-Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)  
-  *Hardware-conscious, production-grade diffusion adaptation series engineered for high-contrast pen-and-ink comic illustration, dense crosshatching, and technical schematics.*
-
-**[Datasets](https://github.com/project-kingmaker/datasets)**  
-  ![Hugging Face](https://img.shields.io/badge/-Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
-  ![Apache Parquet](https://img.shields.io/badge/-Apache%20Parquet-50ABF1?style=flat-square)
-  ![Apple Silicon](https://img.shields.io/badge/-Apple%20Silicon-000000?style=flat-square&logo=apple&logoColor=white)
-  ![MLX](https://img.shields.io/badge/-MLX-9900EF?style=flat-square)  
-  *Vision and hierarchical semantic datasets for LoRA training and local LLM fine-tuning.*
-
-**[Synthetic Conductor](https://github.com/project-kingmaker/synthetic-conductor)**  
-  ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
-  ![MCP](https://img.shields.io/badge/-Model%20Context%20Protocol-000000?style=flat-square)
-  ![Audio LLM](https://img.shields.io/badge/-Audio%20LLM%20Training%20Data-8A2BE2?style=flat-square)  
-  *Agent-first multi-MCP orchestration for deterministic harmony, procedural MIDI arrangement, and automated Ableton Live 12 production—built for generating training data for audio LLMs.*
-
 **[Bard](https://github.com/project-kingmaker/bard)**  
   ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
   ![Apple Silicon](https://img.shields.io/badge/-Apple%20Silicon-000000?style=flat-square&logo=apple&logoColor=white)
@@ -111,12 +105,18 @@
   ![Hugging Face](https://img.shields.io/badge/-Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)  
   *End-to-end local audio dataset curation, multimodal captioning, and DoRA fine-tuning pipeline for Stable Audio 3 on Apple Silicon.*
 
-**[Stable Audio 3 Small Music — Lo-Fi Jazz](https://github.com/project-kingmaker/stable-audio-3-small-music-lowfi-jazz)**  
-  ![Stable Audio 3](https://img.shields.io/badge/-Stable%20Audio%203-FF5500?style=flat-square)
+**[Synthetic Conductor](https://github.com/project-kingmaker/synthetic-conductor)**  
+  ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
+  ![MCP](https://img.shields.io/badge/-Model%20Context%20Protocol-000000?style=flat-square)
+  ![Audio LLM](https://img.shields.io/badge/-Audio%20LLM%20Training%20Data-8A2BE2?style=flat-square)  
+  *Agent-first multi-MCP orchestration for deterministic harmony, procedural MIDI arrangement, and automated Ableton Live 12 production—built for generating training data for audio LLMs.*
+
+**[Datasets](https://github.com/project-kingmaker/datasets)**  
+  ![Hugging Face](https://img.shields.io/badge/-Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
+  ![Apache Parquet](https://img.shields.io/badge/-Apache%20Parquet-50ABF1?style=flat-square)
   ![Apple Silicon](https://img.shields.io/badge/-Apple%20Silicon-000000?style=flat-square&logo=apple&logoColor=white)
-  ![MLX](https://img.shields.io/badge/-MLX-9900EF?style=flat-square)
-  ![Hugging Face](https://img.shields.io/badge/-Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)  
-  *Locally fine-tuned, Apple Silicon–optimized Stable Audio 3.0 Small (`sm-music`) DoRA adapter and fused checkpoint engineered for warm, vinyl-textured lo-fi jazz generation.*
+  ![MLX](https://img.shields.io/badge/-MLX-9900EF?style=flat-square)  
+  *Vision and hierarchical semantic datasets for LoRA training and local LLM fine-tuning.*
 
 ---
 
@@ -554,6 +554,6 @@
   *A reliable, lightweight backup automation utility built to keep critical personal data safe and effortlessly archived.*
 
 **[Super Dotfiles](https://github.com/ninja-in-brazil/super-dotfiles)**  
-  ![Shell](https://img.shields.io/badge/-Shell-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
+  ![Shell](https://img.shields.io/badge/-Shell-4EAA25?style=flat-square&logo=gnubash&logoColor=white)  
   *An ergonomic macOS terminal and development environment that treats the CLI as an instrument, tuned for maximum efficiency and flow.*
 
