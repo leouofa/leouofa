@@ -105,6 +105,12 @@
   ![Hugging Face](https://img.shields.io/badge/-Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)  
   *End-to-end local audio dataset curation, multimodal captioning, and DoRA fine-tuning pipeline for Stable Audio 3 on Apple Silicon.*
 
+**[Visionary](https://github.com/project-kingmaker/visionary)**  
+  ![Shell](https://img.shields.io/badge/-Shell-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
+  ![Apple Silicon](https://img.shields.io/badge/-Apple%20Silicon-000000?style=flat-square&logo=apple&logoColor=white)
+  ![LTX-2.3](https://img.shields.io/badge/-LTX--2.3-FF6B6B?style=flat-square)  
+  *LTX-2.3 LoRA fine-tuning on 16 GB Apple Silicon.*
+
 **[Synthetic Conductor](https://github.com/project-kingmaker/synthetic-conductor)**  
   ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
   ![MCP](https://img.shields.io/badge/-Model%20Context%20Protocol-000000?style=flat-square)
