@@ -84,6 +84,13 @@
   ![Hugging Face](https://img.shields.io/badge/-Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)  
   *Locally fine-tuned, Apple Silicon–optimized Stable Audio 3.0 Small DoRA adapter and fused checkpoint engineered for warm, vinyl-textured lo-fi jazz generation.*
 
+**[LTX-2.3 MLX Q4 Comic](https://github.com/project-kingmaker/ltx-2.3-mlx-q4-comic)**  
+  ![LTX-2.3](https://img.shields.io/badge/-LTX--2.3-FF6B6B?style=flat-square)
+  ![Apple Silicon](https://img.shields.io/badge/-Apple%20Silicon-000000?style=flat-square&logo=apple&logoColor=white)
+  ![MLX](https://img.shields.io/badge/-MLX-9900EF?style=flat-square)
+  ![Hugging Face](https://img.shields.io/badge/-Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)  
+  *4-bit quantized MLX adaptation of LTX-2.3 fine-tuned on Apple Silicon for comic-style video generation.*
+
 **[LLM Goalie](https://github.com/project-kingmaker/llm-goalie)**  
   ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
   ![Apple Silicon](https://img.shields.io/badge/-Apple%20Silicon-000000?style=flat-square&logo=apple&logoColor=white)
