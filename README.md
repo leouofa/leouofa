@@ -98,6 +98,12 @@
   ![Hugging Face](https://img.shields.io/badge/-Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)  
   *Production-grade, local-first LLM fine-tuning and evaluation engine for Apple Silicon with automated hyperparameter tournaments, active early stopping, and catastrophic forgetting defense.*
 
+**[Executor](https://github.com/project-kingmaker/executor)**  
+  ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
+  ![Apple Silicon](https://img.shields.io/badge/-Apple%20Silicon-000000?style=flat-square&logo=apple&logoColor=white)
+  ![MLX](https://img.shields.io/badge/-MLX-9900EF?style=flat-square)  
+  *Local audio, image, and video generation on Apple Silicon — behind one command.*
+
 **[Imaginator](https://github.com/project-kingmaker/imaginator)**  
   ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
   ![Apple Silicon](https://img.shields.io/badge/-Apple%20Silicon-000000?style=flat-square&logo=apple&logoColor=white)
