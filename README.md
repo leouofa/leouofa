@@ -106,10 +106,11 @@
   *End-to-end local audio dataset curation, multimodal captioning, and DoRA fine-tuning pipeline for Stable Audio 3 on Apple Silicon.*
 
 **[Visionary](https://github.com/project-kingmaker/visionary)**  
+  ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
   ![Shell](https://img.shields.io/badge/-Shell-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
   ![Apple Silicon](https://img.shields.io/badge/-Apple%20Silicon-000000?style=flat-square&logo=apple&logoColor=white)
   ![LTX-2.3](https://img.shields.io/badge/-LTX--2.3-FF6B6B?style=flat-square)  
-  *LTX-2.3 LoRA fine-tuning on 16 GB Apple Silicon.*
+  *End-to-end local video LTX-2.3 LoRA fine-tuning on 16 GB Apple Silicon.*
 
 **[Synthetic Conductor](https://github.com/project-kingmaker/synthetic-conductor)**  
   ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
