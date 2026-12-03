@@ -138,6 +138,16 @@
   ![MLX](https://img.shields.io/badge/-MLX-9900EF?style=flat-square)  
   *Vision and hierarchical semantic datasets for LoRA training and local LLM fine-tuning.*
 
+**[Prompter](https://github.com/project-kingmaker/prompter)**  
+  ![Rust](https://img.shields.io/badge/-Rust-000000?style=flat-square&logo=rust&logoColor=white)
+  ![CLI](https://img.shields.io/badge/-CLI-4EAA25?style=flat-square&logo=gnubash&logoColor=white)  
+  *A fast, native visual prompt card manager and headless CLI command runner for JSON prompt lists.*
+
+**[Prompter MCP](https://github.com/project-kingmaker/prompter-mcp)**  
+  ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+  ![MCP](https://img.shields.io/badge/-Model%20Context%20Protocol-000000?style=flat-square)  
+  *MCP Server for Prompter, enabling programmatic inspection, authoring, and reorganization of prompt decks with human-in-the-loop safety.*
+
 ---
 
 ### 🔍 OSINT & Knowledge Systems
