@@ -278,7 +278,8 @@
 
 ---
 
-### 🎵 Music & Audio-Visual Tools
+### 🎥 Video & Visual Tools
+
 **[Ninja-Shader](https://github.com/leouofa/ninja-shader)**  
   ![Rust](https://img.shields.io/badge/-Rust-000000?style=flat-square&logo=rust&logoColor=white)
   ![wgpu](https://img.shields.io/badge/-wgpu%20(WebGPU)-blue?style=flat-square&logo=webgpu&logoColor=white)
@@ -332,6 +333,10 @@
   ![egui](https://img.shields.io/badge/-egui-8A2BE2?style=flat-square)
   ![FFmpeg](https://img.shields.io/badge/-FFmpeg-007808?style=flat-square&logo=ffmpeg&logoColor=white)  
   *A lightweight, native desktop application in Rust for syncing video clips to audio tracks with real-time preview, duration-matching modes (Loop, Time-Stretch, Ping-Pong), and non-blocking H.264/AAC MP4 export.*
+
+---
+
+### 🎵 Music & Audio Tools
 
 **[Gridbeat](https://github.com/leouofa/gridbeat)**  
   ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
