@@ -377,6 +377,11 @@
   ![Audio DSP](https://img.shields.io/badge/-Audio%20DSP-FF5500?style=flat-square)  
   *A lightweight, C-based audio engine and tone generator designed for low-latency sound synthesis and processing.*
 
+**[Groover](https://github.com/delta-orchid/groover)**  
+  ![Rust](https://img.shields.io/badge/-Rust-000000?style=flat-square&logo=rust&logoColor=white)
+  ![Audio DSP](https://img.shields.io/badge/-Audio%20DSP-FF5500?style=flat-square)  
+  *A native, real-time automated DJ mixing desktop application written in Rust.*
+
 ---
 
 ### ⚡ Productivity & Habits
