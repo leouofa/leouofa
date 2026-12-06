@@ -19,6 +19,7 @@
 - **[Project Tidalwave](https://github.com/project-tidalwave)** — Independent video games, arcade fighters, and interactive media engineered in Godot 4.
 - **[Delta Orchid](https://github.com/delta-orchid)** — Open-source music creation, theory engines, hardware integrations, and LLM tooling.
 - **[Project Loudhorn](https://github.com/project-loudhorn)** — Open-source publishing tools that make physical, printed books and songbooks accessible through code.
+- **[Project Squared](https://github.com/project-squared)** — Making social easier and more fun with purpose-built tools for presentations and virality.
 
 ---
 
