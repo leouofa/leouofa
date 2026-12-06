@@ -279,6 +279,22 @@
 
 ---
 
+### 🍸 Social Tools
+**[Represent](https://github.com/project-squared/represent)**  
+  ![Rust](https://img.shields.io/badge/-Rust-000000?style=flat-square&logo=rust&logoColor=white)  
+  *A fast, native Markdown presentation app written in Rust — featuring a live split-pane editor, built-in Vim modal editing, automatic contrast-aware theming, and distraction-free fullscreen presentation mode.*
+
+**[Represent MCP](https://github.com/project-squared/represent-mcp)**  
+  ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+  ![MCP](https://img.shields.io/badge/-Model%20Context%20Protocol-000000?style=flat-square)  
+  *A lightweight MCP server that connects AI assistants and coding agents directly to a running Represent Markdown presentation app.*
+
+**[Diffuser](https://github.com/project-squared/diffuser)**  
+  ![Rust](https://img.shields.io/badge/-Rust-000000?style=flat-square&logo=rust&logoColor=white)  
+  *Turn Markdown decks into viral, audio-reactive videos—no video editor required.*
+
+---
+
 ### 🎥 Video & Visual Tools
 
 **[Ninja-Shader](https://github.com/leouofa/ninja-shader)**  
