@@ -581,6 +581,11 @@
   ![Ratatui](https://img.shields.io/badge/-Ratatui-black?style=flat-square)  
   *A fast CLI command runner and keyboard-driven Ratatui TUI studio that turns scattered shell aliases, scripts, and Makefiles into version-controlled Markdown runbooks.*
 
+**[Octo-X](https://github.com/octopus-harness/octo-x)**  
+  ![Rust](https://img.shields.io/badge/-Rust-000000?style=flat-square&logo=rust&logoColor=white)
+  ![Markdown](https://img.shields.io/badge/-Markdown-000000?style=flat-square&logo=markdown&logoColor=white)  
+  *A zero-bloat, native Rust menu-bar script launcher powered by Markdown.*
+
 **[Devbook](https://github.com/leouofa/devbook)**  
   ![Ruby on Rails](https://img.shields.io/badge/-Rails%208-D30001?style=flat-square&logo=rubyonrails&logoColor=white)
   ![Hotwire](https://img.shields.io/badge/-Hotwire%20%2F%20Tailwind-F3722C?style=flat-square)  
