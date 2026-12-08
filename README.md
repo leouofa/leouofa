@@ -620,3 +620,8 @@
   ![Shell](https://img.shields.io/badge/-Shell-4EAA25?style=flat-square&logo=gnubash&logoColor=white)  
   *An ergonomic macOS terminal and development environment that treats the CLI as an instrument, tuned for maximum efficiency and flow.*
 
+**[Nvim Custom](https://github.com/leouofa/nvim-custom)**  
+  ![Neovim](https://img.shields.io/badge/-Neovim-57A143?style=flat-square&logo=neovim&logoColor=white)
+  ![Lua](https://img.shields.io/badge/-Lua-2C2D72?style=flat-square&logo=lua&logoColor=white)  
+  *A stripped-down, high-speed Neovim configuration built on LazyVim.*
+
