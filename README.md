@@ -410,6 +410,11 @@
   ![Audio DSP](https://img.shields.io/badge/-Audio%20DSP-FF5500?style=flat-square)  
   *A native, real-time automated DJ mixing desktop application written in Rust.*
 
+**[Ableton Tokyo Night](https://github.com/leouofa/ableton-tokyo-night)**  
+  ![Ableton Live](https://img.shields.io/badge/-Ableton%20Live%2012-000000?style=flat-square&logo=ableton&logoColor=white)
+  ![Theme](https://img.shields.io/badge/-Tokyo%20Night%20Theme-7AA2F7?style=flat-square)  
+  *Tokyo Night theme for Ableton 12.*
+
 ---
 
 ### ⚡ Productivity & Habits
