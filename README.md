@@ -586,6 +586,11 @@
   ![Markdown](https://img.shields.io/badge/-Markdown-000000?style=flat-square&logo=markdown&logoColor=white)  
   *A zero-bloat, native Rust menu-bar script launcher powered by Markdown.*
 
+**[Octo-Switch](https://github.com/octopus-harness/octo-switch)**  
+  ![Rust](https://img.shields.io/badge/-Rust-000000?style=flat-square&logo=rust&logoColor=white)
+  ![macOS](https://img.shields.io/badge/-macOS-000000?style=flat-square&logo=apple&logoColor=white)  
+  *Instant, keyboard-first application switching for macOS—no Electron, no lag, no mouse required.*
+
 **[Devbook](https://github.com/leouofa/devbook)**  
   ![Ruby on Rails](https://img.shields.io/badge/-Rails%208-D30001?style=flat-square&logo=rubyonrails&logoColor=white)
   ![Hotwire](https://img.shields.io/badge/-Hotwire%20%2F%20Tailwind-F3722C?style=flat-square)  
