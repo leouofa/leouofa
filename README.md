@@ -99,6 +99,10 @@
   ![Hugging Face](https://img.shields.io/badge/-Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)  
   *Production-grade, local-first LLM fine-tuning and evaluation engine for Apple Silicon with automated hyperparameter tournaments, active early stopping, and catastrophic forgetting defense.*
 
+**[FreeToken FreeRun](https://github.com/project-kingmaker/freetoken-freerun)**  
+  ![Local AI](https://img.shields.io/badge/-Local%20AI-000000?style=flat-square)  
+  *Always-on, high-speed local AI inference on consumer hardware.*
+
 **[Executor](https://github.com/project-kingmaker/executor)**  
   ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
   ![Apple Silicon](https://img.shields.io/badge/-Apple%20Silicon-000000?style=flat-square&logo=apple&logoColor=white)
