@@ -100,7 +100,8 @@
   *Production-grade, local-first LLM fine-tuning and evaluation engine for Apple Silicon with automated hyperparameter tournaments, active early stopping, and catastrophic forgetting defense.*
 
 **[FreeToken FreeRun](https://github.com/project-kingmaker/freetoken-freerun)**  
-  ![Local AI](https://img.shields.io/badge/-Local%20AI-000000?style=flat-square)  
+  ![Local AI](https://img.shields.io/badge/-Local%20AI-000000?style=flat-square)
+  ![Windows](https://img.shields.io/badge/-Windows-0078D6?style=flat-square&logo=windows&logoColor=white)  
   *Always-on, high-speed local AI inference on consumer hardware.*
 
 **[Executor](https://github.com/project-kingmaker/executor)**  
