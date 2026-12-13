@@ -594,7 +594,7 @@
 **[Octo-Run](https://github.com/octopus-harness/octo-run)**  
   ![Rust](https://img.shields.io/badge/-Rust-000000?style=flat-square&logo=rust&logoColor=white)
   ![Ratatui](https://img.shields.io/badge/-Ratatui-black?style=flat-square)  
-  *A fast CLI command runner and keyboard-driven Ratatui TUI studio that turns scattered shell aliases, scripts, and Makefiles into version-controlled Markdown runbooks.*
+  *A fast CLI command runner and keyboard-driven Ratatui TUI studio that turns scattered shell aliases, scripts, and Makefiles into version-controlled Markdown runbooks, and can also execute Octo-Com runbooks with your CLI agent runner such as OpenCode.*
 
 **[Octo-X](https://github.com/octopus-harness/octo-x)**  
   ![Rust](https://img.shields.io/badge/-Rust-000000?style=flat-square&logo=rust&logoColor=white)
