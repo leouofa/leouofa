@@ -154,6 +154,11 @@
   ![MCP](https://img.shields.io/badge/-Model%20Context%20Protocol-000000?style=flat-square)  
   *MCP Server for Prompter, enabling programmatic inspection, authoring, and reorganization of prompt decks with human-in-the-loop safety.*
 
+**[Ninja Coach](https://github.com/ninja-in-brazil/ninja-coach)**  
+  ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+  ![Vercel AI SDK](https://img.shields.io/badge/-Vercel%20AI%20SDK-000000?style=flat-square&logo=vercel&logoColor=white)  
+  *AI-powered performance coach engineered to help high-performers establish and sustain elite daily routines.*
+
 ---
 
 ### 🔍 OSINT & Knowledge Systems
@@ -464,20 +469,12 @@
   ![MCP](https://img.shields.io/badge/-Model%20Context%20Protocol-000000?style=flat-square)  
   *MCP Server for Ninja CRM, equipping autonomous AI agents with full-cycle sales execution, lead qualification, and outreach drafting capabilities.*
 
-**[Ninja Coach](https://github.com/ninja-in-brazil/ninja-coach)**  
-  ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-  ![Vercel AI SDK](https://img.shields.io/badge/-Vercel%20AI%20SDK-000000?style=flat-square&logo=vercel&logoColor=white)  
-  *AI-powered performance coach engineered to help high-performers establish and sustain elite daily routines.*
 
 **[Ninja Track](https://github.com/ninja-in-brazil/ninja-track)**  
   ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
   ![Mobile](https://img.shields.io/badge/-React%20Native%20%2F%20Mobile-61DAFB?style=flat-square&logo=react&logoColor=black)  
   *A focused mobile habit tracker built to cultivate consistency without cognitive friction or interface overwhelm.*
 
-**[Language Accelerator](https://github.com/leouofa/language-accelerator)**  
-  ![Ruby](https://img.shields.io/badge/-Ruby-CC342D?style=flat-square&logo=ruby&logoColor=white)  
-  *Automated vocabulary extraction and frequency-ranking pipeline in Ruby to accelerate foreign language learning from PDF literature.*
-  
 ---
 
 ### 🔭 Theology, Sociology, Archeology & STEM
@@ -598,7 +595,7 @@
 **[Octo-Run](https://github.com/octopus-harness/octo-run)**  
   ![Rust](https://img.shields.io/badge/-Rust-000000?style=flat-square&logo=rust&logoColor=white)
   ![Ratatui](https://img.shields.io/badge/-Ratatui-black?style=flat-square)  
-  *A fast CLI command runner and keyboard-driven Ratatui TUI studio that turns scattered shell aliases, scripts, and Makefiles into version-controlled Markdown runbooks, and can also execute Octo-Com runbooks with your CLI agent runner such as OpenCode.*
+  *A fast CLI command runner and keyboard-driven Ratatui TUI studio that turns scattered shell aliases, scripts, and Makefiles into version-controlled runbooks, and can also execute Octo-Com runbooks with your CLI agent runner such as OpenCode.*
 
 **[Octo-X](https://github.com/octopus-harness/octo-x)**  
   ![Rust](https://img.shields.io/badge/-Rust-000000?style=flat-square&logo=rust&logoColor=white)
@@ -641,11 +638,6 @@
   ![Ratatui](https://img.shields.io/badge/-Ratatui-black?style=flat-square)  
   *A blazing-fast, keyboard-driven TUI interface for Memorable, featuring 3-pane memory inspection, and semantic nearest-neighbor search.*
 
-**[Rapid UI](https://github.com/leouofa/rapid-ui)**  
-  ![Ruby](https://img.shields.io/badge/-Ruby-CC342D?style=flat-square&logo=ruby&logoColor=white)
-  ![Rails](https://img.shields.io/badge/-Rails-D30001?style=flat-square&logo=rubyonrails&logoColor=white)  
-  *Component-driven UI development framework for Ruby on Rails, building modular, testable interfaces on top of ViewComponent.*
-
 **[Simple Backup](https://github.com/macron1-automations/simple-backup)**  
   ![Ruby](https://img.shields.io/badge/-Ruby-CC342D?style=flat-square&logo=ruby&logoColor=white)  
   *A reliable, lightweight backup automation utility built to keep critical personal data safe and effortlessly archived.*
@@ -659,3 +651,11 @@
   ![Lua](https://img.shields.io/badge/-Lua-2C2D72?style=flat-square&logo=lua&logoColor=white)  
   *A stripped-down, high-speed Neovim configuration built on LazyVim.*
 
+**[Language Accelerator](https://github.com/leouofa/language-accelerator)**  
+  ![Ruby](https://img.shields.io/badge/-Ruby-CC342D?style=flat-square&logo=ruby&logoColor=white)  
+  *Automated vocabulary extraction and frequency-ranking pipeline in Ruby to accelerate foreign language learning from PDF literature.*
+
+**[Rapid UI](https://github.com/leouofa/rapid-ui)**  
+  ![Ruby](https://img.shields.io/badge/-Ruby-CC342D?style=flat-square&logo=ruby&logoColor=white)
+  ![Rails](https://img.shields.io/badge/-Rails-D30001?style=flat-square&logo=rubyonrails&logoColor=white)  
+  *Component-driven UI development framework for Ruby on Rails, building modular, testable interfaces on top of ViewComponent.*
