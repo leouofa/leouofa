@@ -581,6 +581,10 @@
   ![Ratatui](https://img.shields.io/badge/-Ratatui-black?style=flat-square)  
   *A zero-bloat prompt and runbook engine in Rust featuring sub-millisecond CLI retrieval for AI agents and an interactive Ratatui TUI studio for engineers.*
 
+**[Octo-Com Runbooks](https://github.com/octopus-harness/octo-com-runbooks)**  
+  ![Markdown](https://img.shields.io/badge/-Markdown%20Runbooks-000000?style=flat-square&logo=markdown&logoColor=white)  
+  *Zero-bloat, Git-native AI agent runbooks for multi-domain research.*
+
 **[Octo-Run OpenCode](https://github.com/octopus-harness/octo-run-opencode)**  
   ![OpenCode](https://img.shields.io/badge/-OpenCode-000000?style=flat-square)
   ![Markdown](https://img.shields.io/badge/-Markdown%20Runbooks-000000?style=flat-square&logo=markdown&logoColor=white)  
