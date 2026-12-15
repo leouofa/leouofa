@@ -13,12 +13,12 @@
 - **[Ninja in Brazil](https://github.com/ninja-in-brazil)** — Productivity, habits, and developer environment tooling.
 - **[Macron1 Automations](https://github.com/macron1-automations)** — OSINT pipelines, knowledge grounding, and Rails CMS tooling.
 - **[Project Kingmaker](https://github.com/project-kingmaker)** — Making local AI practical for everyone through agent-driven workflows.
-- **[Octopus Harness](https://github.com/octopus-harness)** — AI agent workspace harnesses and Rust TUI runbook engines.
+- **[Octopus Harness](https://github.com/octopus-harness)** — AI agent workspace harnesses, productivity tools and Rust TUI runbook engines.
 - **[Project Cinderblock](https://github.com/project-cinderblock)** — Locally hosted Ruby on Rails computational laboratories paired with MCP servers.
 - **[Loud Thunder](https://github.com/loud-thunder)** — Programmable, LLM-driven generative art built on real-time GPU code.
 - **[Project Tidalwave](https://github.com/project-tidalwave)** — Independent video games, arcade fighters, and interactive media engineered in Godot 4.
 - **[Delta Orchid](https://github.com/delta-orchid)** — Open-source music creation, theory engines, hardware integrations, and LLM tooling.
-- **[Project Loudhorn](https://github.com/project-loudhorn)** — Open-source publishing tools that make physical, printed books and songbooks accessible through code.
+- **[Project Loudhorn](https://github.com/project-loudhorn)** — Publishing tools that make physical, printed books and songbooks accessible through code.
 - **[Project Squared](https://github.com/project-squared)** — Making social easier and more fun with purpose-built tools for presentations and virality.
 
 ---
