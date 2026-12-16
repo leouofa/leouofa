@@ -643,7 +643,12 @@
   *A reliable, lightweight backup automation utility built to keep critical personal data safe and effortlessly archived.*
 
 **[Super Dotfiles](https://github.com/ninja-in-brazil/super-dotfiles)**  
-  ![Shell](https://img.shields.io/badge/-Shell-4EAA25?style=flat-square&logo=gnubash&logoColor=white)  
+  ![macOS](https://img.shields.io/badge/-macOS-000000?style=flat-square&logo=apple&logoColor=white)
+  ![Shell](https://img.shields.io/badge/-Shell-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
+  ![tmux](https://img.shields.io/badge/-tmux-1BB91F?style=flat-square&logo=tmux&logoColor=white)
+  ![Neovim](https://img.shields.io/badge/-Neovim-57A143?style=flat-square&logo=neovim&logoColor=white)
+  ![Alacritty](https://img.shields.io/badge/-Alacritty-F46D01?style=flat-square&logo=alacritty&logoColor=white)
+  ![Lua](https://img.shields.io/badge/-Lua-2C2D72?style=flat-square&logo=lua&logoColor=white)  
   *An ergonomic macOS terminal and development environment that treats the CLI as an instrument, tuned for maximum efficiency and flow.*
 
 **[Nvim Custom](https://github.com/leouofa/nvim-custom)**  
