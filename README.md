@@ -300,7 +300,11 @@
   *A lightweight MCP server that connects AI assistants and coding agents directly to a running Represent Markdown presentation app.*
 
 **[Diffuser](https://github.com/project-squared/diffuser)**  
-  ![Rust](https://img.shields.io/badge/-Rust-000000?style=flat-square&logo=rust&logoColor=white)  
+  ![Rust](https://img.shields.io/badge/-Rust-000000?style=flat-square&logo=rust&logoColor=white)
+  ![egui](https://img.shields.io/badge/-egui-8A2BE2?style=flat-square)
+  ![wgpu](https://img.shields.io/badge/-wgpu-8A2BE2?style=flat-square)
+  ![WGSL](https://img.shields.io/badge/-WGSL-005A9C?style=flat-square)
+  ![FFmpeg](https://img.shields.io/badge/-FFmpeg-007808?style=flat-square&logo=ffmpeg&logoColor=white)  
   *Turn Markdown decks into viral, audio-reactive videos—no video editor required.*
 
 ---
