@@ -472,6 +472,11 @@
   ![Ratatui](https://img.shields.io/badge/-Ratatui-black?style=flat-square)  
   *A blazing-fast, keyboard-driven terminal user interface (TUI) for NoteKing built with Rust and Ratatui.*
 
+**[NoteKing wtfutil Module](https://github.com/octopus-harness/noteking-wtfutil-module)**  
+  ![Go](https://img.shields.io/badge/-Go-00ADD8?style=flat-square&logo=go&logoColor=white)
+  ![wtfutil](https://img.shields.io/badge/-wtfutil-000000?style=flat-square)  
+  *A lightweight, idiomatic Go module for wtfutil that integrates with NoteKing to surface recent notes and notebook activity directly in your terminal dashboard.*
+
 **[Ninja CRM](https://github.com/leouofa/ninja-crm)**  
   ![Ruby on Rails](https://img.shields.io/badge/-Rails%208-D30001?style=flat-square&logo=rubyonrails&logoColor=white)
   ![Hotwire](https://img.shields.io/badge/-Hotwire%20%2F%20Tailwind-F3722C?style=flat-square)
