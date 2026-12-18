@@ -452,6 +452,11 @@
   ![Ratatui](https://img.shields.io/badge/-Ratatui-black?style=flat-square)  
   *A blazing-fast, keyboard-driven terminal user interface (TUI) for Doer built with Rust and Ratatui, featuring interactive task toggling and 3-pane navigation.*
 
+**[Doer wtfutil Module](https://github.com/octopus-harness/doer-wtfutil-module)**  
+  ![Go](https://img.shields.io/badge/-Go-00ADD8?style=flat-square&logo=go&logoColor=white)
+  ![wtfutil](https://img.shields.io/badge/-wtfutil-000000?style=flat-square)  
+  *A lightweight, idiomatic Go module for wtfutil that integrates with Doer to surface real-time done vs. not done todo metrics and per-list progress directly in your terminal dashboard.*
+
 **[NoteKing](https://github.com/leouofa/noteking)**  
   ![Ruby on Rails](https://img.shields.io/badge/-Rails%208-D30001?style=flat-square&logo=rubyonrails&logoColor=white)
   ![Hotwire](https://img.shields.io/badge/-Hotwire%20%2F%20Tailwind-F3722C?style=flat-square)  
