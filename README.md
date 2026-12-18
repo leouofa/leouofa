@@ -178,6 +178,11 @@
   ![MCP](https://img.shields.io/badge/-Model%20Context%20Protocol-000000?style=flat-square)  
   *MCP Server for MacronX, connecting AI agents to ingest raw intelligence signals, triage inboxes, and synthesize intelligence briefs.*
 
+**[MacronX wtfutil Module](https://github.com/macron1-automations/macronx-wtfutil-module)**  
+  ![Go](https://img.shields.io/badge/-Go-00ADD8?style=flat-square&logo=go&logoColor=white)
+  ![wtfutil](https://img.shields.io/badge/-wtfutil-111111?style=flat-square)  
+  *Real-time MacronX inbox triage counts right inside your wtfutil terminal dashboard.*
+
 **[Local Wikidata](https://github.com/macron1-automations/local-wikidata)**  
   ![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
   ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
