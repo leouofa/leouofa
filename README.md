@@ -489,6 +489,11 @@
   ![MCP](https://img.shields.io/badge/-Model%20Context%20Protocol-000000?style=flat-square)  
   *MCP Server for Ninja CRM, equipping autonomous AI agents with full-cycle sales execution, lead qualification, and outreach drafting capabilities.*
 
+**[Ninja CRM wtfutil Module](https://github.com/leouofa/ninja-crm-wtfutil-module)**  
+  ![Go](https://img.shields.io/badge/-Go-00ADD8?style=flat-square&logo=go&logoColor=white)
+  ![wtfutil](https://img.shields.io/badge/-wtfutil-000000?style=flat-square)  
+  *A wtfutil terminal dashboard widget for Ninja CRM that surfaces real-time lead counts grouped by category and pipeline stage.*
+
 
 **[Ninja Track](https://github.com/ninja-in-brazil/ninja-track)**  
   ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
