@@ -632,6 +632,12 @@
   ![macOS](https://img.shields.io/badge/-macOS-000000?style=flat-square&logo=apple&logoColor=white)  
   *Instant, keyboard-first application switching for macOS—no Electron, no lag, no mouse required.*
 
+**[MCP Tower](https://github.com/octopus-harness/mcp-tower)**  
+  ![Rust](https://img.shields.io/badge/-Rust-000000?style=flat-square&logo=rust&logoColor=white)
+  ![Ratatui](https://img.shields.io/badge/-Ratatui-black?style=flat-square)
+  ![MCP](https://img.shields.io/badge/-Model%20Context%20Protocol-000000?style=flat-square)  
+  *One catalog for all your MCP servers. Toggle individual servers or whole toolsets across OpenCode and Antigravity from a fast Rust TUI.*
+
 **[Devbook](https://github.com/leouofa/devbook)**  
   ![Ruby on Rails](https://img.shields.io/badge/-Rails%208-D30001?style=flat-square&logo=rubyonrails&logoColor=white)
   ![Hotwire](https://img.shields.io/badge/-Hotwire%20%2F%20Tailwind-F3722C?style=flat-square)  
