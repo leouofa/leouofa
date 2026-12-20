@@ -414,10 +414,11 @@
 
 **[Loop Bro](https://github.com/delta-orchid/loop-bro)**  
   ![C++](https://img.shields.io/badge/-C%2B%2B20-00599C?style=flat-square&logo=c%2B%2B&logoColor=white)
-  ![JUCE](https://img.shields.io/badge/-JUCE%208-black?style=flat-square)
-  ![Audio Plugin](https://img.shields.io/badge/-VST3%20%2F%20AU-FF5500?style=flat-square)
-  ![Ableton Push 3](https://img.shields.io/badge/-Push%203%20%2B%20M4L-000000?style=flat-square&logo=ableton&logoColor=white)  
-  *An intelligent, auto-triggered looper and phrase capture plugin (VST3, AU, Standalone). Features Ableton Push 3 hardware integration and includes a companion Max for Live device.*
+  ![JUCE](https://img.shields.io/badge/-JUCE%208-84cc16?style=flat-square)
+  ![Audio Plugin](https://img.shields.io/badge/-VST3%20%7C%20AU%20%7C%20Standalone-2563eb?style=flat-square)
+  ![Ableton Live](https://img.shields.io/badge/-Ableton%20Live%2012%2B-111827?style=flat-square&logo=abletonlive&logoColor=white)
+  ![Push 3](https://img.shields.io/badge/-Push%203%20%2B%20M4L-10b981?style=flat-square)  
+  *A hands-free, auto-triggered audio looper (VST3, AU, macOS Standalone) built for live loopers—featuring a configurable pre-roll buffer, auto tail-trimming, native Ableton Push 3 banks, and a companion Max for Live device that drops warped, Auto BPM clips straight into Ableton Live 12+ Session View.*
   
 
 **[Ninja Tone](https://github.com/delta-orchid/ninja-tone)**  
