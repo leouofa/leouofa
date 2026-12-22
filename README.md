@@ -489,6 +489,12 @@
   ![wtfutil](https://img.shields.io/badge/-wtfutil-000000?style=flat-square)  
   *A lightweight, idiomatic Go module for wtfutil that integrates with NoteKing to surface recent notes and notebook activity directly in your terminal dashboard.*
 
+**[NoteKing iOS](https://github.com/octopus-harness/noteking-ios)**  
+  ![Swift](https://img.shields.io/badge/-Swift-F05138?style=flat-square&logo=swift&logoColor=white)
+  ![SwiftUI](https://img.shields.io/badge/-SwiftUI-0071E3?style=flat-square)
+  ![iOS | iPadOS](https://img.shields.io/badge/-iOS%20%7C%20iPadOS-0A84FF?style=flat-square&logo=apple&logoColor=white)  
+  *A native SwiftUI companion app for NoteKing on iPhone and iPad, featuring Markdown note-taking, technical designs, ADRs, and an adaptive workspace.*
+
 **[Ninja CRM](https://github.com/leouofa/ninja-crm)**  
   ![Ruby on Rails](https://img.shields.io/badge/-Rails%208-D30001?style=flat-square&logo=rubyonrails&logoColor=white)
   ![Hotwire](https://img.shields.io/badge/-Hotwire%20%2F%20Tailwind-F3722C?style=flat-square)
