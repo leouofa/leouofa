@@ -188,6 +188,12 @@
   ![wtfutil](https://img.shields.io/badge/-wtfutil-111111?style=flat-square)  
   *Real-time MacronX inbox triage counts right inside your wtfutil terminal dashboard.*
 
+**[MacronX iOS](https://github.com/macron1-automations/macronx-ios)**  
+  ![Swift](https://img.shields.io/badge/-Swift-F05138?style=flat-square&logo=swift&logoColor=white)
+  ![SwiftUI](https://img.shields.io/badge/-SwiftUI-0071E3?style=flat-square)
+  ![iOS | iPadOS](https://img.shields.io/badge/-iOS%20%7C%20iPadOS-0A84FF?style=flat-square&logo=apple&logoColor=white)  
+  *A native SwiftUI companion app for MacronX on iPhone and iPad for navigating and triaging the OSINT pipeline on the go.*
+
 **[Local Wikidata](https://github.com/macron1-automations/local-wikidata)**  
   ![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
   ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
