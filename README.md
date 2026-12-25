@@ -389,6 +389,13 @@
   ![FFmpeg](https://img.shields.io/badge/-FFmpeg-007808?style=flat-square&logo=ffmpeg&logoColor=white)  
   *A native Rust desktop app for mapping videos and images onto 3D shapes with HDR backgrounds, real-time post-processing (bloom, glow, tone mapping), and MP4 export.*
 
+**[Blender LFO](https://github.com/loud-thunder/blender-lfo)**  
+  ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
+  ![Blender](https://img.shields.io/badge/-Blender%204.2%2B-EA7600?style=flat-square&logo=blender&logoColor=white)
+  ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+  ![Audio DSP](https://img.shields.io/badge/-Audio%20DSP-FF5500?style=flat-square)  
+  *A zero-dependency Blender 4.2+ extension providing named, BPM-synced LFOs accessible directly in driver expressions via `lfo("name")`, with built-in audio BPM detection and single-axis right-click apply.*
+
 ---
 
 ### 🎵 Music & Audio Tools
