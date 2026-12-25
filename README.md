@@ -31,6 +31,7 @@
 ![RubyLLM](https://img.shields.io/badge/RubyLLM-CC342D?style=flat-square&logo=ruby&logoColor=white)
 ![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
 ![egui](https://img.shields.io/badge/-egui-8A2BE2?style=flat-square)
+![wgpu](https://img.shields.io/badge/-wgpu-8A2BE2?style=flat-square)
 ![Ratatui](https://img.shields.io/badge/Ratatui-000000?style=flat-square&logo=rust&logoColor=white)
 ![Go](https://img.shields.io/badge/-Go-00ADD8?style=flat-square&logo=go&logoColor=white)
 ![WebAssembly](https://img.shields.io/badge/WebAssembly-654FF0?style=flat-square&logo=webassembly&logoColor=white)
@@ -380,6 +381,13 @@
   ![egui](https://img.shields.io/badge/-egui-8A2BE2?style=flat-square)
   ![FFmpeg](https://img.shields.io/badge/-FFmpeg-007808?style=flat-square&logo=ffmpeg&logoColor=white)  
   *A lightweight, native desktop application in Rust for syncing video clips to audio tracks with real-time preview, duration-matching modes (Loop, Time-Stretch, Ping-Pong), and non-blocking H.264/AAC MP4 export.*
+
+**[3D Mix](https://github.com/loud-thunder/3d-mix)**  
+  ![Rust](https://img.shields.io/badge/-Rust-000000?style=flat-square&logo=rust&logoColor=white)
+  ![egui](https://img.shields.io/badge/-egui-8A2BE2?style=flat-square)
+  ![wgpu](https://img.shields.io/badge/-wgpu-8A2BE2?style=flat-square)
+  ![FFmpeg](https://img.shields.io/badge/-FFmpeg-007808?style=flat-square&logo=ffmpeg&logoColor=white)  
+  *A native Rust desktop app for mapping videos and images onto 3D shapes with HDR backgrounds, real-time post-processing (bloom, glow, tone mapping), and MP4 export.*
 
 ---
 
