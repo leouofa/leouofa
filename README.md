@@ -394,7 +394,7 @@
   ![Blender](https://img.shields.io/badge/-Blender%204.2%2B-EA7600?style=flat-square&logo=blender&logoColor=white)
   ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
   ![Audio DSP](https://img.shields.io/badge/-Audio%20DSP-FF5500?style=flat-square)  
-  *A zero-dependency Blender 4.2+ extension providing named, BPM-synced LFOs accessible directly in driver expressions via `lfo("name")`, with built-in audio BPM detection and single-axis right-click apply.*
+  *A zero-dependency Blender 4.2+ extension providing named, BPM-synced LFOs accessible directly in driver expressions, with built-in audio BPM detection and single-axis right-click apply.*
 
 ---
 
