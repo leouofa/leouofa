@@ -1,11 +1,17 @@
 ## Leonid Medovyy
 
-- 🧑‍🚀 I am Principle Full-Stack Software Engineer (with 20+ years of experience). 
-- 🔟 I started programming calculators at age 5.
-- 💾 My web dev journey began in 1996 (with HTML and Notepad).
-- 🖥️ My first desktop programming language was Visual Basic (1997).
-- 🎓 I graduated from College (UofA) in 2007 with degrees in MIS and OM.
-- 💎 I fell in love with Ruby on Rails in 2011 and have been using it ever since.
+- 🚀 **Lead Forward Deployed Engineer at Salesforce**
+- 🧑‍🚀 Principal Full-Stack & AI Engineer (20+ years shipping code)
+- 🧮 Started programming calculators at age 5
+- 💾 Began web development in 1996 (HTML + Notepad)
+- 🖥️ First desktop language: Visual Basic (1997)
+- 🎓 University of Arizona (2007) — B.S. in MIS & OM
+- 💎 Building with Ruby on Rails since 2011
+- 🥷 **[Ninja in Brazil](https://ninjainbrazil.com)** — open-source tools for modern dev polymaths
+- 🎹 **[GridBeat](https://gridbeat.wiki)** — open-source music learning suite
+- ✍️ **[Polymath Playbook](https://blog.macron1.io)** — essays & technical writing
+- 🎨 **[macron1.io](https://macron1.io)** — polymath side quests & experiments
+
 
 ---
 
