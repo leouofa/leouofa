@@ -538,6 +538,11 @@
   ![Mobile](https://img.shields.io/badge/-React%20Native%20%2F%20Mobile-61DAFB?style=flat-square&logo=react&logoColor=black)  
   *A focused mobile habit tracker built to cultivate consistency without cognitive friction or interface overwhelm.*
 
+**[Ninja in Brazil MCP](https://github.com/ninja-in-brazil/ninja-in-brazil-mcp)**  
+  ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+  ![MCP](https://img.shields.io/badge/-Model%20Context%20Protocol-000000?style=flat-square)  
+  *MCP Server for Ninja in Brazil, turning AI assistants into a personal resume coach to build, tailor, reorder, and audit live developer resume sites.*
+
 ---
 
 ### 🔭 Theology, Sociology, Archeology & STEM
