@@ -437,6 +437,13 @@
   ![Audio DSP](https://img.shields.io/badge/-Audio%20DSP-FF5500?style=flat-square)  
   *A lightweight, low-latency 1-shot scratch instrument and custom DSP sampler built in Max for Live for expressive finger-drumming.*
 
+**[Ableton SuperArp](https://github.com/delta-orchid/ableton-superarp)**  
+  ![Max for Live](https://img.shields.io/badge/-Max%20for%20Live-111111?style=flat-square)
+  ![Ableton Live](https://img.shields.io/badge/-Ableton%20Live%2012-000000?style=flat-square)
+  ![Push 3](https://img.shields.io/badge/-Push%203-10b981?style=flat-square)
+  ![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)  
+  *A dual-zone, scale-aware Max for Live MIDI arpeggiator built for Ableton Live 12 and Push 3 Standalone.*
+
 **[Loop Bro](https://github.com/delta-orchid/loop-bro)**  
   ![C++](https://img.shields.io/badge/-C%2B%2B20-00599C?style=flat-square&logo=c%2B%2B&logoColor=white)
   ![JUCE](https://img.shields.io/badge/-JUCE%208-84cc16?style=flat-square)
