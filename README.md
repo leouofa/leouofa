@@ -450,6 +450,13 @@
   ![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)  
   *A dual-zone, scale-aware Max for Live MIDI arpeggiator built for Ableton Live 12 and Push 3 Standalone.*
 
+**[DrumBud](https://github.com/delta-orchid/drumbud)**  
+  ![Max for Live](https://img.shields.io/badge/-Max%20for%20Live-111111?style=flat-square)
+  ![Ableton Live](https://img.shields.io/badge/-Ableton%20Live%2012-000000?style=flat-square)
+  ![Push 3](https://img.shields.io/badge/-Push%203-10b981?style=flat-square)
+  ![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)  
+  *A Max for Live MIDI effect for Ableton Live 12 and Push 3 Standalone that turns Push encoders into a live generator for density-ascending drum patterns across 16 Drum Rack pads.*
+
 **[Loop Bro](https://github.com/delta-orchid/loop-bro)**  
   ![C++](https://img.shields.io/badge/-C%2B%2B20-00599C?style=flat-square&logo=c%2B%2B&logoColor=white)
   ![JUCE](https://img.shields.io/badge/-JUCE%208-84cc16?style=flat-square)
