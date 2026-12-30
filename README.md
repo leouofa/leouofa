@@ -402,6 +402,11 @@
   ![Audio DSP](https://img.shields.io/badge/-Audio%20DSP-FF5500?style=flat-square)  
   *A zero-dependency Blender 4.2+ extension providing named, BPM-synced LFOs accessible directly in driver expressions, with built-in audio BPM detection and single-axis right-click apply.*
 
+**[Frameshot](https://github.com/loud-thunder/frameshot)**  
+  ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
+  ![Blender](https://img.shields.io/badge/-Blender%204.2%2B-EA7600?style=flat-square&logo=blender&logoColor=white)  
+  *A one-click Blender 4.2+ extension for creating editable, driver-based camera rigs around any collection—auto-framing its bounding box across five procedural motion modes without keyframes.*
+
 ---
 
 ### 🎵 Music & Audio Tools
@@ -456,6 +461,13 @@
   ![Push 3](https://img.shields.io/badge/-Push%203-10b981?style=flat-square)
   ![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)  
   *A Max for Live MIDI effect for Ableton Live 12 and Push 3 Standalone that turns Push encoders into a live generator for density-ascending drum patterns across 16 Drum Rack pads.*
+
+**[Pattern King](https://github.com/delta-orchid/pattern-king)**  
+  ![Max for Live](https://img.shields.io/badge/-Max%20for%20Live-111111?style=flat-square)
+  ![Ableton Live](https://img.shields.io/badge/-Ableton%20Live%2012-000000?style=flat-square)
+  ![Push 3](https://img.shields.io/badge/-Push%203-10b981?style=flat-square)
+  ![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)  
+  *A Max for Live MIDI effect for Ableton Live 12 and Push 3 Standalone that sweeps 127 scale-aware melodic and harmonic patterns across eight instrument engines with one Push encoder.*
 
 **[Loop Bro](https://github.com/delta-orchid/loop-bro)**  
   ![C++](https://img.shields.io/badge/-C%2B%2B20-00599C?style=flat-square&logo=c%2B%2B&logoColor=white)
