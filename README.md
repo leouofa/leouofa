@@ -448,6 +448,13 @@
   ![Audio DSP](https://img.shields.io/badge/-Audio%20DSP-FF5500?style=flat-square)  
   *A lightweight, low-latency 1-shot scratch instrument and custom DSP sampler built in Max for Live for expressive finger-drumming.*
 
+**[MasterDJFX](https://github.com/delta-orchid/dj-fx)**  
+  ![Max for Live](https://img.shields.io/badge/-Max%20for%20Live-111111?style=flat-square)
+  ![Ableton Live](https://img.shields.io/badge/-Ableton%20Live%2012-000000?style=flat-square)
+  ![Push 3](https://img.shields.io/badge/-Push%203-10b981?style=flat-square)
+  ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)  
+  *A 14-knob Ableton Max for Live Master DJ FX plugin built for Ableton Push—combining a bipolar filter, 3-band isolator EQ, reverb, drive/crush, stereo width, master limiter, and a sample-driven Stutter Scratch engine.*
+
 **[Ableton SuperArp](https://github.com/delta-orchid/ableton-superarp)**  
   ![Max for Live](https://img.shields.io/badge/-Max%20for%20Live-111111?style=flat-square)
   ![Ableton Live](https://img.shields.io/badge/-Ableton%20Live%2012-000000?style=flat-square)
